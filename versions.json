@@ -4,22 +4,21 @@
     {
       "version": "26.1.12.3",
       "date": "2026-12-28",
-      "note": "1.�����������ܣ�������һ����ͼ�굯��
-2.�Ż�����Ⱥ�鹤�ߣ����Ӱ�����ʾ��
-3.�Ż�һ��ps���ܡ�",
+      "note": "1.功能搜索功能，点插件第一个主图标弹出\n2.优化智能群组工具，增加帮助提示。\n3.优化一健ps功能。",
       "size": 0,
       "urls": [
-        "http://ymxkdoc.test.upcdn.net/ymxkdoc%2026_1_12_3.rar"
+        "http://ymxkdoc.test.upcdn.net/ymxkdoc%2026_1_12_3.rar",
+ "http://ymxkdoc.test.upcdn.net/ymxkdoc%2026_1_12_2.rar"
       ]
     },
     {
       "version": "26.1.12.1",
       "date": "2026-12-20",
-      "note": "1.��������ʶ���ܣ��ɱ��ػ�ai
-2.�زĹ��ߣ�ѡ�ж����˫���زĽ���ѡ�ж���ߴ�λ�÷��á�,
+      "note": "1.增加文字识别功能，可本地或ai\n2.素材工具，选中对象后双击素材将按选中对象尺寸位置放置。",
       "size": 0,
       "urls": [
-        "http://ymxkdoc.com/download/ymxkdoc 26_1_12_2.rar"
+        "http://ymxkdoc.test.upcdn.net/ymxkdoc%2026_1_12_1.rar",
+        "http://ymxkdoc.com/download/ymxkdoc%2026_1_12_1.rar"
       ]
     }
   ]
